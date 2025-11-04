@@ -1,1 +1,8 @@
-"fastapi\nuvicorn\npydantic\nsqlalchemy\npandas\nrequests\npython-dotenv\nopenai\nredis"  
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+requests
+python-dotenv
+openai
+redis
